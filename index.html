@@ -1,0 +1,62 @@
+<html>
+    <head>
+        <title>
+            style
+        </title>
+        <meta name="viweport" content="width=device-width,initial-scale=1.0">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+    </head>
+    <body>
+        <header>
+            <a href="#" class="logo"><img src="logo.png"></a>
+            <ul class="navigation">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">TV Shows</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">Latest</a></li>
+                <li><a href="#">My List</a></li>
+            </ul>
+            <div class="search">
+                <input type="text" placeholder="Search">
+                <i class="fa fa-search"></i>
+            </div>
+        </header>
+        <div class="banner">
+            <img src="bg (2).jpg" class="bg">
+            <div class="content">
+                    <img src="name.png" class="movietitle">
+                    <h4>
+                        <span>2020</span>
+                        <span><i>12+</i></span>
+                        <span>1h 55min</span>
+                        <span>Action</span>
+                    </h4>
+                    <p>
+                        1965, Donald Kendall, the CEO of Pepsi-Cola, and Herman Lay, the CEO of Frito-Lay1965, Donald Kendall, the CEO of Pepsi-Cola, and Herman Lay, the CEO of Frito-Lay
+                        1965, Donald Kendall, the CEO of Pepsi-Cola, and Herman Lay, the CEO of Frito-Lay1965, Donald Kendall, the CEO of Pepsi-Cola, and Herman Lay, the CEO of Frito-Lay.
+                    </p> 
+                    <div class="buttons">
+                        <a href="#"><i class="fa fa-play" arial-hidden="true"></i>Play</a>
+                        <a href="#"><i class="fa fa-plus" arial-hidden="true"></i>My List</a>
+                    </div>
+            </div>
+            <a class="play" onclick=" t();"><img src="Play.png">Watch Trailer</a>
+        </div>
+        <div class="trailer">
+            <video src="v.mp4" controls="true" ></video>
+            <img src="c.png" class="colse" onclick=" t();">
+        </div>
+        <script>
+            function t()
+            {
+                const trailer = document.querySelector('.trailer');
+                const video = document.querySelector('video');
+                trailer.classList.toggle('active');
+                video.currentTime = 0;
+                video.pause();
+            }
+        </script>
+    </body>
+</html>
